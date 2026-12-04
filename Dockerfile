@@ -2,5 +2,5 @@
 FROM php:8.4-apache
 # Copier le contenu de site/ dans le dossier public d’Apache.
 COPY site/ /var/www/html/
-# Indiquer qu’Apache écoute sur le port 80 dans le conteneur.
+# Indiquer qu’Apache écoute sur le port 80 dans le conteneur
 EXPOSE 80
