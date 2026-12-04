@@ -1,0 +1,12 @@
+# Squall
+
+> Squall est une application mobile IA de suivi de blessures et de rééducation pour sportifs de combat amateurs (BJJ, MMA, grappling, lutte, boxe, judo...). Site vitrine : squall.fit.
+
+Squall aide les pratiquants de sport de combat à comprendre l'origine d'une blessure, à suivre un protocole de rééducation adapté, et à ne pas la laisser devenir chronique, via une IA conversationnelle qui garde en mémoire tout l'historique de blessures de l'utilisateur.
+
+## Pages
+
+- [Accueil](https://squall.fit/): présentation du produit, fonctionnement, différenciation, FAQ.
+- [Politique de confidentialité](https://squall.fit/privacy/): données collectées, sous-traitants, droits RGPD.
+- [Conditions générales d'utilisation](https://squall.fit/terms/): positionnement non médical, règles d'usage.
+- [Mentions légales](https://squall.fit/mentions-legales/): éditeur, hébergeur, contact.
