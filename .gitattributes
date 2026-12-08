@@ -1,0 +1,2 @@
+#Permet la conversion automatique des scripts shell en fin de ligne LF pour éviter les problèmes de compatibilité entre différents systèmes d'exploitation
+scripts/*.sh text eol=lf
