@@ -74,3 +74,15 @@ Membre
 Shan Rédaction du README (issue #16)
 Lissandro   Site web (PR #6), workflow GitHub Actions (PR #8), script deploy.sh (PR #12), script stats.sh (PR #13)
 Paul   Dockerfile et .dockerignore (PR #9), fusion des PR #6, #8, #12 et #13 
+
+
+### Captures d'écran
+
+./scripts/deploy.sh
+Déploiement réussi (images/deploy.png)
+
+./scripts/stats.sh
+Statistiques (images/stats.png)
+
+curl http://EQUIPE.test:8081
+Réponse du site (images/curl.png)
