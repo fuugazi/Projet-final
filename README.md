@@ -76,3 +76,11 @@ Statistiques (images/stats.png)
 
 curl http://EQUIPE.test:8081
 Réponse du site (images/curl.png)
+
+## Qui a fait quoi
+
+| Membre | Issues | Pull requests | Revues |
+|---|---|---|---|
+| Lissandro (liss4ndro) | #1, #4, #7, #11, #14 | #6, #8, #12, #13 | #9, #19 |
+| Paul (chiracxx) | #3 | #9 | #8, #9, #12, #13 |
+| Shan (nashshan) | #5, #16, #17 | #18, #19 | 
