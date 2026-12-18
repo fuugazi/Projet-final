@@ -55,7 +55,7 @@ ce qui compte est la chaîne de déploiement et le travail d'équipe sur GitHub.
 ## Les scripts
 
 | Script | Rôle |
-
+|---|---|
 | `scripts/deploy.sh` | Récupère les dernières modifications (`git pull`), reconstruit l'image Docker, remplace le conteneur `site` sur le port 8081, vérifie avec `curl` que le site répond, puis affiche « Déploiement réussi » ou un message d'échec (`exit 1`) |
 | `scripts/stats.sh` | Lit les logs du conteneur (`docker logs`) et affiche le nombre de requêtes, le nombre d'erreurs 404, l'IP la plus active et la page la plus demandée. Il accepte le nom du conteneur en argument (`site` par défaut) |
 
@@ -65,22 +65,21 @@ Il part de l'image officielle `php:8.4-apache`, copie uniquement le dossier
 `site/` dans `/var/www/html/` et documente le port 80. Le fichier
 `.dockerignore` écarte `.git` de la construction.
 
+## Captures d'écran
 
-### Captures d'écran
+### `./scripts/deploy.sh`
+![Déploiement réussi](images/deploy.png)
 
-./scripts/deploy.sh
-Déploiement réussi (images/deploy.png)
+### `./scripts/stats.sh`
+![Statistiques](images/stats.png)
 
-./scripts/stats.sh
-Statistiques (images/stats.png)
-
-curl http://EQUIPE.test:8081
-Réponse du site (images/curl.png)
+### `curl http://fuugazi.test:8081`
+![Réponse du site](images/curl.png)
 
 ## Qui a fait quoi
 
 | Membre | Issues | Pull requests | Revues |
 |---|---|---|---|
-| Lissandro (liss4ndro) | #1, #4, #7, #11, #14 | #6, #8, #12, #13 | #9, #19 |
+| Lissandro (liss4ndro) | #1, #4, #7, #11, #14, #20 | #6, #8, #12, #13, #21 | #9, #19 |
 | Paul (chiracxx) | #3 | #9 | #8, #9, #12, #13 |
-| Shan (nashshan) | #5, #16, #17 | #18, #19 | 
+| Shan (nashshan) | #5, #16, #17 | #18, #19 | #21 |
